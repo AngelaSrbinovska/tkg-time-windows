@@ -70,7 +70,7 @@ def decompose(n, c, n_all, c_all):
     share = n / n.sum(-1, keepdims=True)
     share_all = n_all / n_all.sum(-1, keepdims=True)
     precision_all = np.where(n_all > 0, c_all / np.maximum(n_all, 1), 0)
-    precision = np.where(n > 0, c / np.maximum(n, 1), precision_all)               # an emptied group keeps its precision
+    precision = np.where(n > 0, c / np.maximum(n, 1), precision_all)                # an emptied group keeps its precision
     composition = ((precision + precision_all) / 2 * (share - share_all)).sum(-1)
     within_group = ((share + share_all) / 2 * (precision - precision_all)).sum(-1)
 

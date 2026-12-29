@@ -1,11 +1,11 @@
 """
 RQ2: Do windows selected on this basis hold up better on later queries than windows selected by overall precision?
 
-    1. Select one window for each rule, using the selection days only (Eq. 5), with our selection and
-       with the four alternatives (a)-(d) of the paper.
-    2. Evaluate the selected windows on the later days (Table 1).
-    3. Repeat both steps for other values of the minimum retention rho.
-    4. Measure how the retention of a fixed 128-day window falls over time.
+1. Select one window for each rule, using the selection days only (Eq. 5), with our selection and
+    with the four alternatives (a)-(d) of the paper.
+2. Evaluate the selected windows on the later days (Table 1).
+3. Repeat both steps for other values of the minimum retention rho.
+4. Measure how the retention of a fixed 128-day window falls over time.
 
 Usage:
     python code/select_windows.py
@@ -15,8 +15,7 @@ Input:
     predictions/selection_days.csv.gz        for step 4
     predictions/later_days.csv.gz            for step 4
 Output:
-    results/selected_windows.csv             for rho = 0.5: the window that each selection chose for
-                                             each rule, and its results on the later days
+    results/selected_windows.csv             for rho = 0.5
 """
 
 
@@ -33,7 +32,7 @@ PROJECT = Path(__file__).resolve().parent.parent
 
 def most_precise(windows, allowed):
     """
-    Return the most precise allowed window. The full history is always allowed; ties go to the longest window.
+    Return the most precise allowed window. The full history is always allowed. Ties go to the longest window.
     """
     candidates = windows[allowed | (windows["window"] == "all")]
     best = candidates[candidates["precision"] == candidates["precision"].max()]

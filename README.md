@@ -93,7 +93,7 @@ These results require a window to keep at least half of the correct predictions 
  
 ## Run the code
  
-The results are included, so you can read them without running anything. Steps 3–5 need only the files in this repository.
+The results are included. Steps 3–5 need only the files in this repository.
  
 **Setup.** Install NumPy and pandas with `pip install -r requirements.txt` (tested with Python 3.13 and 3.14). For steps 1 and 2, download [TLogic](https://github.com/liu-yushan/TLogic), which includes ICEWS14, next to this folder. Learn the rules from inside `TLogic/mycode` (this also needs `joblib`):
  

@@ -81,9 +81,9 @@ def main():
     
     tlogic_folder = Path(sys.argv[1])
     sys.path.insert(0, str(tlogic_folder / "mycode"))
-    
-    import rule_application as tlogic
+
     from grapher import Grapher
+    import rule_application as tlogic
 
     data = Grapher(str(tlogic_folder / "data" / "icews14") + "/")
     rules = read_rules(data.relation2id)
@@ -92,11 +92,13 @@ def main():
     # The recorded answers of each query, and the days on which each fact occurred
     answers = defaultdict(set)
     days_of_fact = defaultdict(set)
+    
     for facts in (data.train_idx, data.valid_idx):
         for subject, relation, obj, day in facts.tolist():
             if relation in head_relations:
                 answers[day, relation, subject].add(obj)
                 days_of_fact[subject, relation, obj].add(day)
+    
     days_of_fact = {fact: sorted(days) for fact, days in days_of_fact.items()}
 
 
@@ -123,7 +125,9 @@ def main():
                     day - earlier_days[position - 1] if position > 0 else "",
                 ]
 
+
     (PROJECT / "predictions").mkdir(exist_ok=True)
+
     for period, (first_day, last_day) in PERIODS.items():
         print(f"{period}: days {first_day} to {last_day}", flush=True)
         predicted = correct = 0

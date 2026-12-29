@@ -58,6 +58,7 @@ def main():
               for rule, predictions in read_predictions("selection_days").groupby("rule")}
 
     results, chosen = [], []
+    
     for number_of_draws in NUMBERS_OF_DRAWS:
         for seed in SEEDS:
             if seed % 20 == 0:
@@ -72,7 +73,6 @@ def main():
     results = pd.concat(results)[["draws", "seed", "selection", "restricted", "succeeded"]]
     results.to_csv(PROJECT / "results" / "seeds.csv", index=False)
     chosen = pd.concat(chosen)
-
     results["share"] = results["succeeded"] / results["restricted"]
     
     for number_of_draws in NUMBERS_OF_DRAWS:

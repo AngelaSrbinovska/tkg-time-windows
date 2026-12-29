@@ -109,6 +109,7 @@ def find_cases(rule, facts):
             days.sort()
 
     cases = {}
+    
     for z, y, t2 in facts_of(rule["second"], facts):
         if t2 > LAST_CASE_DAY or z not in first_days:
             continue
@@ -174,6 +175,7 @@ def main():
     facts = read_facts(facts_path)
 
     rows = []
+
     for head_relation in HEAD_RELATIONS:
         for number, rule in enumerate(select_six(head_relation, rules_path, facts), start=1):
             rows.append({
