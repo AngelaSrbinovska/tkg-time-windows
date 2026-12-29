@@ -1,5 +1,5 @@
 """
-RQ2: Do windows selected by within-group gain hold up better on later queries than windows selected by precision?
+RQ2: Do windows selected on this basis hold up better on later queries than windows selected by overall precision?
 
     1. Select one window for each rule, using the selection days only (Eq. 5), with our selection and
        with the four alternatives (a)-(d) of the paper.

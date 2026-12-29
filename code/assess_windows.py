@@ -159,7 +159,7 @@ def print_answer(windows):
     reliable = positive[positive["within_group_lower_bound"] > 0]
     unreliable = positive[(positive["within_group_lower_bound"] <= 0) & positive["later_change"].notna()]
 
-    print("RQ1: how much of the precision gain remains among predictions with similar recurrence?")
+    print("RQ1: How much of a window's precision gain remains among predictions with similar recurrence?")
     print(f"  rule-window pairs                                   {len(pairs)}")
     print(f"  the window raised precision                         {len(gains)}")
     print(f"    more than half of the gain from composition       {mostly_composition.sum()}")
