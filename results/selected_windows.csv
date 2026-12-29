@@ -1,0 +1,121 @@
+rule,selection,window,predictions,correct,precision,precision_change,retention,restricted,precision_failure,retention_failure,succeeded
+Make_statement_R1,Unrestricted,all,60896,830,0.0136298,,1.0,False,False,False,False
+Make_statement_R1,Shared,128,23519,592,0.0251711,0.0115413,0.713253,True,False,False,True
+Make_statement_R1,Precision-based,128,23519,592,0.0251711,0.0115413,0.713253,True,False,False,True
+Make_statement_R1,Total-gain bound,128,23519,592,0.0251711,0.0115413,0.713253,True,False,False,True
+Make_statement_R1,Ours,128,23519,592,0.0251711,0.0115413,0.713253,True,False,False,True
+Make_statement_R2,Unrestricted,all,9095,271,0.0297966,,1.0,False,False,False,False
+Make_statement_R2,Shared,128,3398,140,0.0412007,0.0114041,0.516605,True,False,False,True
+Make_statement_R2,Precision-based,128,3398,140,0.0412007,0.0114041,0.516605,True,False,False,True
+Make_statement_R2,Total-gain bound,128,3398,140,0.0412007,0.0114041,0.516605,True,False,False,True
+Make_statement_R2,Ours,128,3398,140,0.0412007,0.0114041,0.516605,True,False,False,True
+Make_statement_R3,Unrestricted,all,10289,140,0.0136068,,1.0,False,False,False,False
+Make_statement_R3,Shared,128,4056,86,0.0212032,0.00759639,0.614286,True,False,False,True
+Make_statement_R3,Precision-based,128,4056,86,0.0212032,0.00759639,0.614286,True,False,False,True
+Make_statement_R3,Total-gain bound,all,10289,140,0.0136068,,1.0,False,False,False,False
+Make_statement_R3,Ours,all,10289,140,0.0136068,,1.0,False,False,False,False
+Make_statement_R4,Unrestricted,all,76510,1022,0.0133577,,1.0,False,False,False,False
+Make_statement_R4,Shared,128,29357,694,0.02364,0.0102823,0.679061,True,False,False,True
+Make_statement_R4,Precision-based,128,29357,694,0.02364,0.0102823,0.679061,True,False,False,True
+Make_statement_R4,Total-gain bound,128,29357,694,0.02364,0.0102823,0.679061,True,False,False,True
+Make_statement_R4,Ours,128,29357,694,0.02364,0.0102823,0.679061,True,False,False,True
+Make_statement_R5,Unrestricted,all,45313,210,0.00463443,,1.0,False,False,False,False
+Make_statement_R5,Shared,128,16205,94,0.00580068,0.00116625,0.447619,True,False,True,False
+Make_statement_R5,Precision-based,128,16205,94,0.00580068,0.00116625,0.447619,True,False,True,False
+Make_statement_R5,Total-gain bound,128,16205,94,0.00580068,0.00116625,0.447619,True,False,True,False
+Make_statement_R5,Ours,all,45313,210,0.00463443,,1.0,False,False,False,False
+Make_statement_R6,Unrestricted,all,640,23,0.0359375,,1.0,False,False,False,False
+Make_statement_R6,Shared,128,136,10,0.0735294,0.0375919,0.434783,True,False,True,False
+Make_statement_R6,Precision-based,128,136,10,0.0735294,0.0375919,0.434783,True,False,True,False
+Make_statement_R6,Total-gain bound,128,136,10,0.0735294,0.0375919,0.434783,True,False,True,False
+Make_statement_R6,Ours,all,640,23,0.0359375,,1.0,False,False,False,False
+Consult_R1,Unrestricted,all,5568,91,0.0163434,,1.0,False,False,False,False
+Consult_R1,Shared,128,2845,31,0.0108963,-0.00544708,0.340659,True,True,True,False
+Consult_R1,Precision-based,128,2845,31,0.0108963,-0.00544708,0.340659,True,True,True,False
+Consult_R1,Total-gain bound,all,5568,91,0.0163434,,1.0,False,False,False,False
+Consult_R1,Ours,all,5568,91,0.0163434,,1.0,False,False,False,False
+Consult_R2,Unrestricted,all,114846,722,0.00628668,,1.0,False,False,False,False
+Consult_R2,Shared,128,47479,552,0.0116262,0.00533951,0.764543,True,False,False,True
+Consult_R2,Precision-based,64,19838,397,0.0200121,0.0137254,0.549861,True,False,False,True
+Consult_R2,Total-gain bound,64,19838,397,0.0200121,0.0137254,0.549861,True,False,False,True
+Consult_R2,Ours,64,19838,397,0.0200121,0.0137254,0.549861,True,False,False,True
+Consult_R3,Unrestricted,all,35789,301,0.00841041,,1.0,False,False,False,False
+Consult_R3,Shared,128,13290,143,0.01076,0.00234956,0.475083,True,False,True,False
+Consult_R3,Precision-based,128,13290,143,0.01076,0.00234956,0.475083,True,False,True,False
+Consult_R3,Total-gain bound,128,13290,143,0.01076,0.00234956,0.475083,True,False,True,False
+Consult_R3,Ours,all,35789,301,0.00841041,,1.0,False,False,False,False
+Consult_R4,Unrestricted,all,19940,210,0.0105316,,1.0,False,False,False,False
+Consult_R4,Shared,128,5446,108,0.0198311,0.00929947,0.514286,True,False,False,True
+Consult_R4,Precision-based,128,5446,108,0.0198311,0.00929947,0.514286,True,False,False,True
+Consult_R4,Total-gain bound,128,5446,108,0.0198311,0.00929947,0.514286,True,False,False,True
+Consult_R4,Ours,128,5446,108,0.0198311,0.00929947,0.514286,True,False,False,True
+Consult_R5,Unrestricted,all,11785,175,0.0148494,,1.0,False,False,False,False
+Consult_R5,Shared,128,3640,49,0.0134615,-0.00138785,0.28,True,True,True,False
+Consult_R5,Precision-based,128,3640,49,0.0134615,-0.00138785,0.28,True,True,True,False
+Consult_R5,Total-gain bound,all,11785,175,0.0148494,,1.0,False,False,False,False
+Consult_R5,Ours,all,11785,175,0.0148494,,1.0,False,False,False,False
+Consult_R6,Unrestricted,all,3240,59,0.0182099,,1.0,False,False,False,False
+Consult_R6,Shared,128,311,17,0.0546624,0.0364525,0.288136,True,False,True,False
+Consult_R6,Precision-based,all,3240,59,0.0182099,,1.0,False,False,False,False
+Consult_R6,Total-gain bound,all,3240,59,0.0182099,,1.0,False,False,False,False
+Consult_R6,Ours,all,3240,59,0.0182099,,1.0,False,False,False,False
+Make_an_appeal_or_request_R1,Unrestricted,all,7807,56,0.00717305,,1.0,False,False,False,False
+Make_an_appeal_or_request_R1,Shared,128,3505,17,0.00485021,-0.00232284,0.303571,True,True,True,False
+Make_an_appeal_or_request_R1,Precision-based,all,7807,56,0.00717305,,1.0,False,False,False,False
+Make_an_appeal_or_request_R1,Total-gain bound,all,7807,56,0.00717305,,1.0,False,False,False,False
+Make_an_appeal_or_request_R1,Ours,all,7807,56,0.00717305,,1.0,False,False,False,False
+Make_an_appeal_or_request_R2,Unrestricted,all,36748,229,0.00623163,,1.0,False,False,False,False
+Make_an_appeal_or_request_R2,Shared,128,16345,173,0.0105843,0.00435264,0.755459,True,False,False,True
+Make_an_appeal_or_request_R2,Precision-based,128,16345,173,0.0105843,0.00435264,0.755459,True,False,False,True
+Make_an_appeal_or_request_R2,Total-gain bound,128,16345,173,0.0105843,0.00435264,0.755459,True,False,False,True
+Make_an_appeal_or_request_R2,Ours,128,16345,173,0.0105843,0.00435264,0.755459,True,False,False,True
+Make_an_appeal_or_request_R3,Unrestricted,all,7690,120,0.0156047,,1.0,False,False,False,False
+Make_an_appeal_or_request_R3,Shared,128,2409,44,0.0182648,0.00266016,0.366667,True,False,True,False
+Make_an_appeal_or_request_R3,Precision-based,128,2409,44,0.0182648,0.00266016,0.366667,True,False,True,False
+Make_an_appeal_or_request_R3,Total-gain bound,128,2409,44,0.0182648,0.00266016,0.366667,True,False,True,False
+Make_an_appeal_or_request_R3,Ours,all,7690,120,0.0156047,,1.0,False,False,False,False
+Make_an_appeal_or_request_R4,Unrestricted,all,23706,266,0.0112208,,1.0,False,False,False,False
+Make_an_appeal_or_request_R4,Shared,128,10301,205,0.019901,0.00868019,0.770677,True,False,False,True
+Make_an_appeal_or_request_R4,Precision-based,64,4073,136,0.0333906,0.0221698,0.511278,True,False,False,True
+Make_an_appeal_or_request_R4,Total-gain bound,64,4073,136,0.0333906,0.0221698,0.511278,True,False,False,True
+Make_an_appeal_or_request_R4,Ours,64,4073,136,0.0333906,0.0221698,0.511278,True,False,False,True
+Make_an_appeal_or_request_R5,Unrestricted,all,10029,192,0.0191445,,1.0,False,False,False,False
+Make_an_appeal_or_request_R5,Shared,128,4029,92,0.0228345,0.00368997,0.479167,True,False,True,False
+Make_an_appeal_or_request_R5,Precision-based,128,4029,92,0.0228345,0.00368997,0.479167,True,False,True,False
+Make_an_appeal_or_request_R5,Total-gain bound,128,4029,92,0.0228345,0.00368997,0.479167,True,False,True,False
+Make_an_appeal_or_request_R5,Ours,all,10029,192,0.0191445,,1.0,False,False,False,False
+Make_an_appeal_or_request_R6,Unrestricted,all,17078,108,0.00632393,,1.0,False,False,False,False
+Make_an_appeal_or_request_R6,Shared,128,5901,74,0.0125402,0.00621632,0.685185,True,False,False,True
+Make_an_appeal_or_request_R6,Precision-based,128,5901,74,0.0125402,0.00621632,0.685185,True,False,False,True
+Make_an_appeal_or_request_R6,Total-gain bound,128,5901,74,0.0125402,0.00621632,0.685185,True,False,False,True
+Make_an_appeal_or_request_R6,Ours,all,17078,108,0.00632393,,1.0,False,False,False,False
+Express_intent_to_meet_or_negotiate_R1,Unrestricted,all,45423,329,0.00724303,,1.0,False,False,False,False
+Express_intent_to_meet_or_negotiate_R1,Shared,128,16862,210,0.012454,0.00521101,0.638298,True,False,False,True
+Express_intent_to_meet_or_negotiate_R1,Precision-based,64,6229,94,0.0150907,0.00784768,0.285714,True,False,True,False
+Express_intent_to_meet_or_negotiate_R1,Total-gain bound,64,6229,94,0.0150907,0.00784768,0.285714,True,False,True,False
+Express_intent_to_meet_or_negotiate_R1,Ours,64,6229,94,0.0150907,0.00784768,0.285714,True,False,True,False
+Express_intent_to_meet_or_negotiate_R2,Unrestricted,all,3122,73,0.0233824,,1.0,False,False,False,False
+Express_intent_to_meet_or_negotiate_R2,Shared,128,1403,65,0.0463293,0.0229468,0.890411,True,False,False,True
+Express_intent_to_meet_or_negotiate_R2,Precision-based,128,1403,65,0.0463293,0.0229468,0.890411,True,False,False,True
+Express_intent_to_meet_or_negotiate_R2,Total-gain bound,128,1403,65,0.0463293,0.0229468,0.890411,True,False,False,True
+Express_intent_to_meet_or_negotiate_R2,Ours,all,3122,73,0.0233824,,1.0,False,False,False,False
+Express_intent_to_meet_or_negotiate_R3,Unrestricted,all,13675,253,0.0185009,,1.0,False,False,False,False
+Express_intent_to_meet_or_negotiate_R3,Shared,128,4877,152,0.0311667,0.0126658,0.600791,True,False,False,True
+Express_intent_to_meet_or_negotiate_R3,Precision-based,128,4877,152,0.0311667,0.0126658,0.600791,True,False,False,True
+Express_intent_to_meet_or_negotiate_R3,Total-gain bound,128,4877,152,0.0311667,0.0126658,0.600791,True,False,False,True
+Express_intent_to_meet_or_negotiate_R3,Ours,all,13675,253,0.0185009,,1.0,False,False,False,False
+Express_intent_to_meet_or_negotiate_R4,Unrestricted,all,17083,273,0.0159808,,1.0,False,False,False,False
+Express_intent_to_meet_or_negotiate_R4,Shared,128,5490,176,0.0320583,0.0160775,0.644689,True,False,False,True
+Express_intent_to_meet_or_negotiate_R4,Precision-based,128,5490,176,0.0320583,0.0160775,0.644689,True,False,False,True
+Express_intent_to_meet_or_negotiate_R4,Total-gain bound,128,5490,176,0.0320583,0.0160775,0.644689,True,False,False,True
+Express_intent_to_meet_or_negotiate_R4,Ours,128,5490,176,0.0320583,0.0160775,0.644689,True,False,False,True
+Express_intent_to_meet_or_negotiate_R5,Unrestricted,all,17322,107,0.00617712,,1.0,False,False,False,False
+Express_intent_to_meet_or_negotiate_R5,Shared,128,5328,40,0.00750751,0.00133039,0.373832,True,False,True,False
+Express_intent_to_meet_or_negotiate_R5,Precision-based,128,5328,40,0.00750751,0.00133039,0.373832,True,False,True,False
+Express_intent_to_meet_or_negotiate_R5,Total-gain bound,128,5328,40,0.00750751,0.00133039,0.373832,True,False,True,False
+Express_intent_to_meet_or_negotiate_R5,Ours,128,5328,40,0.00750751,0.00133039,0.373832,True,False,True,False
+Express_intent_to_meet_or_negotiate_R6,Unrestricted,all,14340,317,0.022106,,1.0,False,False,False,False
+Express_intent_to_meet_or_negotiate_R6,Shared,128,5030,198,0.0393638,0.0172578,0.624606,True,False,False,True
+Express_intent_to_meet_or_negotiate_R6,Precision-based,128,5030,198,0.0393638,0.0172578,0.624606,True,False,False,True
+Express_intent_to_meet_or_negotiate_R6,Total-gain bound,128,5030,198,0.0393638,0.0172578,0.624606,True,False,False,True
+Express_intent_to_meet_or_negotiate_R6,Ours,128,5030,198,0.0393638,0.0172578,0.624606,True,False,False,True
